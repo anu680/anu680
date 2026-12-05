@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Anu 👋
 
-<!--
-**anu680/anu680** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 About Me
 
-Here are some ideas to get you started:
+- B.Tech Graduate in Electronics and Communication Engineering.
+- Interested in both Hardware Engineering and Software Development.
+- Passionate about technology, innovation and problem-solving.
+- Always eager to learn new skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Hardware Interests
+
+- Digital Electronics
+- VLSI Design
+- Embedded Systems
+- Circuit Design
+- PCB Testing
+
+💻 Software Interests
+
+- Java
+- Python
+- SQL
+- Web Development
+- Software Development
+
+🎯 Career Objective
+
+To develop my technical knowledge and build a successful career in both Hardware and Software domains.
+
+🌱 Currently Learning
+
+- Programming
+- Hardware Design
+- New Technologies
