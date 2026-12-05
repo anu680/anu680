@@ -66,3 +66,15 @@ An embedded systems project that automates railway cargo transportation and unlo
 - Gained practical exposure to PCB testing.
 - Learned basic hardware testing and troubleshooting.
 
+- ## Career Interests
+
+- Embedded Systems
+- VLSI Design
+- Hardware Testing
+- PCB Testing
+- Electronics and Communication
+
+## Connect With Me
+
+- GitHub: https://github.com/anu680
+
