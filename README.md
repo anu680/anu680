@@ -57,3 +57,12 @@ An embedded systems project that automates railway cargo transportation and unlo
 - **Tools:** Keil µVision
 - **Core Interests:** Embedded Systems, VLSI, PCB Testing
 
+- ## Internship Experience
+
+**Company:** Robotronics Private Limited
+
+**Role:** PCB Testing
+
+- Gained practical exposure to PCB testing.
+- Learned basic hardware testing and troubleshooting.
+
