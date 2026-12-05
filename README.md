@@ -32,3 +32,12 @@ To develop my technical knowledge and build a successful career in both Hardware
 - Programming
 - Hardware Design
 - New Technologies
+
+
+## My Projects
+
+### Smart Railway Cargo Transport with Autonomous Unloading System
+
+An embedded systems project that automates railway cargo transportation and unloading using sensors and a microcontroller.
+
+[View Project on GitHub](https://github.com/anu680/Smart-Railway-Cargo-Transport-with-Autonomous-unloading-system)
